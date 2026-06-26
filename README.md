@@ -1,3 +1,5 @@
+# Alunos: Alberto Zilio, Lucas Steffens, Roni Pereira
+
 # Modelagem Preditiva da Temperatura do Óleo Hidráulico
 
 Projeto acadêmico desenvolvido para análise, pré-processamento, treinamento, avaliação e deploy de modelos de Machine Learning aplicados ao monitoramento da temperatura do óleo hidráulico de uma unidade hidráulica.
